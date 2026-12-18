@@ -1,7 +1,7 @@
 ## Dhairya Agarwal
 
 B.E. Mechanical Engineering with a Minor in Finance, **BITS Pilani, Hyderabad Campus** (2023–2027).
-Product Management Intern at **InMobi**.
+Ex - Product Management Intern at **InMobi**.
 
 I work at the overlap of **finance** (valuation, credit and market risk, derivatives) and **product** (experimentation, funnels, user research). Each repository below is a self-contained study with code, tests, a Colab notebook and a written methodology.
 
